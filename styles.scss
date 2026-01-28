@@ -1,0 +1,615 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+$brC: #5E2727;
+$grC: #777777;
+$dbrC: #342222;
+
+
+@mixin lineAlignment(){
+    display: flex;
+    flex-direction: row;
+}
+@mixin columnAlignment(){
+    display: flex;
+    flex-direction: column;
+}
+@mixin btnStyle(){
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: $dbrC;
+    color: white;
+    font-family: 'Raleway';
+    letter-spacing: 1.2px;
+}
+@mixin mainText(){
+    letter-spacing: 0.1px;
+    color: $grC;
+    font-size: 16px;
+    line-height: 26px;
+}
+@mixin topTitle(){
+    font-weight: 600;
+    letter-spacing: 0%;
+    color: $brC;
+    font-size: 18px;
+    line-height: 26px;
+}
+@mixin title(){
+    font-weight: 600;
+    letter-spacing: 0%;
+    line-height: 62px;
+}
+@mixin partTitle(){
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    color: $brC;
+    font-size: 20px;
+    line-height: auto;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    font-family: "Raleway", sans-serif;
+    max-width: 1350px;
+    margin: 0 285px;
+}
+
+.header{
+    height: 61px;
+    margin-top: 20px;
+    @include lineAlignment();
+    align-items: center;
+    justify-content: space-between;
+
+    .header__title{
+        font-size: 24px;
+        @include lineAlignment();
+        color: $brC;
+
+        .title__first{
+            font-style: italic;
+            font-weight: 500;
+        }
+    }
+
+    .header__headerBlock{
+        width: 681px;
+        @include lineAlignment();
+        justify-content: space-between;
+
+        .headerBlock__navbar{
+            margin-left: 13px;
+            width: 453px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .navbar__parts{
+                color: $grC;
+                font-size: 18px;
+                text-decoration: none;
+            }
+            .navbar__parts:hover{
+                color: $brC;
+                font-weight: 600;
+            }
+        }
+
+        .headerBlock__btn{
+            @include btnStyle();
+            width: 177px;
+            height: 61px;
+            font-size: 18px;
+            letter-spacing: 1.3px;
+        }
+    }
+}
+
+.home{
+    @include lineAlignment();
+    font-family: "Raleway", sans-serif;
+    margin-left: 285px;
+
+    .home__textBlock{
+        @include columnAlignment();
+        width: 637px;
+        height: 336px;
+        margin-top: 247px;
+
+        .textBlock__title{
+            @include title();
+            font-size: 52px;
+        }
+        .textBlock__main{
+            margin-top: 23px;
+            @include mainText();
+            max-width: 565px;
+            height: 102px;
+        }
+        .textBlock__btn{
+            margin-top: 30px;
+            width: 162px;
+            height: 61px;
+            @include btnStyle();
+        }
+    }
+    .home__homeImg{
+        margin-top: 18px;
+        margin-left: 7px;
+    }
+}
+
+.transition{
+    margin-top: -60px;
+    
+}
+
+.about{
+    @include lineAlignment();
+    margin-top: -26px;
+    font-family: "Raleway", sans-serif;
+
+    .aboutImg{
+        margin-left: 169px;
+    }
+    .about__textBlock{
+        @include columnAlignment();
+        width: 690px;
+        margin-top: 182px;
+        margin-left: -33px;
+
+        .textBlock__topTitle{
+            @include topTitle();
+        }
+        .textBlock__title{
+            @include title();
+            font-size: 42px;
+            margin-top: 8px;
+        }
+        .textBlock__mainF{
+            @include mainText();
+            margin-top: 15px;
+            max-width: 691px;
+        }
+        .textBlock__mainS{
+            @include mainText();
+            margin-top: 7px;
+        }
+        .textBlock__btn{
+            width: 153px;
+            height: 61px;
+            margin-top: 35px;
+            @include btnStyle();
+        }
+    }
+}
+
+.projects{
+    @include columnAlignment();
+    align-items: center;
+    font-family: "Raleway", sans-serif;
+    margin-left: 13px;
+    margin-top: 8px;
+
+    .projects__topTitle{
+        @include topTitle();
+    }
+    .projects__title{
+        @include title();
+        margin-top: 8px;
+        font-size: 42px;
+    }
+    .projects__projBlock{
+        @include lineAlignment();
+
+        .leftBtn{
+            margin-right: 40px;
+            margin-top: 390px;
+            width: 50px;
+            height: 50px;
+        }
+        .projBlock__textBlock{
+            @include columnAlignment();
+            background-color: #a3a3a3;
+            border-radius: 30px;
+            width: 1350px;
+            height: 625px;
+            margin-top: 102px;
+            
+            .textBlock__title{
+                margin-top: 348px;
+                margin-left: 45px;
+                line-height: 28px;
+                font-weight: 600;
+                font-size: 24px;
+                color: white;
+            }
+            .textBlock__main{
+                width: 534px;
+                margin-top: 12px;
+                margin-left: 45px;
+                line-height: 26px;
+                font-size: 16px;
+                color: white;
+            }
+            .textBlock__a{
+                margin-top: 20px;
+                margin-left: 45px;
+                line-height: auto;
+                font-size: 18px;
+                font-weight: 500;
+                text-decoration-line: underline;
+                color: white;
+            }
+        }
+        .rightBtn{
+            margin-left: 40px;
+            margin-top: 390px;
+            width: 50px;
+            height: 50px;
+        }
+    }
+}
+
+.transitionS{
+    margin-top: 15px;
+}
+
+.windows{
+    @include columnAlignment();
+    align-items: center;
+    font-family: "Raleway", sans-serif;
+    margin-top: 5px;
+    margin-left: 13px;
+    
+    .windows__topTitle{
+        @include topTitle();
+    }
+    .windows__title{
+        width: 702px;
+        @include title();
+        text-align: center;
+        margin-top: 8px;
+        font-size: 42px;
+    }
+    .windows__cardsBlock{
+        @include columnAlignment();
+
+        .cardsBlock__topBlock{
+            @include lineAlignment();
+            width: 1350px;
+            justify-content: space-between;
+            margin-top: 52px;
+
+            .cardsBlock__card{
+                width: 433px;
+
+                .card__cardTitle{
+                    font-weight: 500;
+                    font-size: 20px;
+                    line-height: 28px;
+                    margin-top: 18px;
+                }
+                .card__cardText{
+                    @include mainText();
+                    line-height: 28px;
+                    letter-spacing: 0.09px;
+                    margin-top: 10px;
+                }
+            }
+        }
+        .cardsBlock__bottBlock{
+            @include lineAlignment();
+            width: 1350px;
+            justify-content: space-between;
+            margin-top: 30px;
+            
+            .cardsBlock__card{
+                width: 433px;
+
+                .card__cardTitle{
+                    font-weight: 500;
+                    font-size: 20px;
+                    line-height: 28px;
+                    margin-top: 18px;
+                }
+                .card__cardText{
+                    @include mainText();
+                    line-height: 28px;
+                    letter-spacing: 0.09px;
+                    margin-top: 10px;
+                }
+            }
+        }
+    }
+}
+
+.testimonial{
+    @include columnAlignment();
+    align-items: center;
+    font-family: "Raleway", sans-serif;
+    margin-left: 13px;
+    margin-top: -17px;
+
+    .testimonial__topTitle{
+        @include topTitle();
+        font-size: 18px;
+    }
+    .testimonial__title{
+        @include title();
+        font-size: 42px;
+        letter-spacing: 0.5px;
+    }
+    .testimonial__infoBlock{
+        @include lineAlignment();
+        width: 1450px;
+        align-items: center;
+        justify-content: space-between;
+        margin-left: 5px;
+
+        .leftBtn{
+            width: 50px;
+            height: 50px;
+            margin-top: 120px;
+        }
+
+        .infoBlock__textBlock{
+            margin-top: 55px;
+            @include columnAlignment();
+            align-items: center;
+            text-align: center;
+            width: 1030px;
+
+            .client{
+                width: 100px;
+                height: 100px;
+            }
+            .textBlock__main{
+                @include mainText();
+                margin-top: 30px;
+                letter-spacing: 0;
+            }
+        }
+        .rightBtn{
+            width: 50px;
+            height: 50px;
+            margin-top: 120px;
+        }
+    }
+    .testimonial__clientBlock{
+        @include columnAlignment();
+        align-items: center;
+        margin-top: 60px;
+        margin-left: 5px;
+
+        .clientBlock__name{
+            font-size: 24px;
+            color: $brC;
+            font-weight: 700;
+        }
+        .clientBlock__rang{
+            margin-top: 5px;
+            margin-left: 5px;
+        }
+        .stars{
+            margin-top: 13px;
+        }
+    }
+    .pagination{
+        margin-top: 61px;
+        margin-left: 5px;
+    }
+}
+
+.sunguard{
+    @include lineAlignment();
+    
+    .sunguard__textBlock{
+        @include columnAlignment();
+        margin-left: 286px;
+
+        .textBlock__topTitle{
+            @include topTitle();
+            margin-top: 46px;
+            font-family: "Raleway", sans-serif;
+        }
+
+        .textBlock__cardsBlock{
+            @include columnAlignment();
+            height: 507px;
+            justify-content: space-between;
+            margin-top: 95px;
+
+            .cardsBlock__card{
+                @include lineAlignment();
+                width: 638px;
+
+                .cardImg{
+                    width: 49px;
+                    height: 57px;
+                    object-fit: cover;
+                    max-width: none; 
+                }
+
+                .card__text{
+                    margin-left: 22px;
+                    font-family: "Open Sans", sans-serif;
+
+                    .text__title{
+                        color: $brC;
+                        margin-top: 12px;
+                        font-size: 20px;
+                        line-height: 26px;
+                        font-weight: 600;
+                    }
+                    .text__main{
+                        margin-top: 8px;
+                        @include mainText();
+                    }
+                }
+            }
+        }
+    }
+    .sunguardImg{
+        margin-top: -128px;
+        margin-left: 12px;
+    }
+}
+
+.transitionT{
+    margin-top: -35px;
+}
+
+.blog{
+    @include columnAlignment();
+    align-items: center;
+    font-family: "Raleway", sans-serif;
+    margin-top: -13px;    
+
+    .blog__topTitle{
+        @include topTitle();
+        margin-left: 13px;
+                
+    }
+    .blog__title{
+        margin-left: 13px;
+        @include title();
+        font-size: 42px;
+        letter-spacing: 0.5px;
+    }
+    .blog__blogBlock{
+        margin-top: 33px;
+        @include lineAlignment();
+        width: 1350px;
+        justify-content: space-between;
+
+        .blogBlock__card{
+            width: 431px;
+            @include columnAlignment();
+            align-items: center;
+
+            .card__renctangle{
+                max-width: 430px;
+                height: 351px;
+                margin-left: 13px;
+            }
+            .card__title{
+                color: $brC;
+                margin-top: 17px;
+                max-width: 408px;
+                text-align: left;
+                font-size: 24px;
+                line-height: 34px;
+                font-weight: 600;
+            }
+
+            .card__main{
+                max-width: 430px;
+                @include mainText();
+                margin-top: 5px;
+                margin-left: 8px;
+            }
+
+            .card__readMore{
+                max-width: 116px;
+                @include lineAlignment();
+                margin-top: 12px;
+                margin-right: 298px;
+
+                .readMore__a{
+                    line-height: 25px;
+                    font-weight: 700;
+                    letter-spacing: 0.1px;
+                    color: $brC;
+                    width: 89px;
+                }
+            }
+        }
+    }
+}
+
+.footer{
+    margin: 17px 226px 0 226px;
+    max-width: 1350px;
+    @include columnAlignment();
+    font-family: "Raleway", sans-serif;
+    align-items: center;
+
+    .footer__block{
+        @include lineAlignment();
+        
+
+        .block__partFirst{
+            @include columnAlignment();
+
+            .partFirst__title{
+                font-size: 44px;
+                @include lineAlignment();
+                color: $brC;
+
+                .title__first{
+                    font-style: italic;
+                    font-weight: 500;
+                }
+            }
+            .partFirst__links{
+                width: 190px;
+                display: flex;
+                justify-content: space-between;
+                margin-top: 38px;
+            }
+        }
+        .block__partSecond{
+            @include columnAlignment();
+            margin-left: 78px;
+
+            .part_topTitle{
+                @include partTitle();
+            }
+
+            .part__quickLinks{
+                @include columnAlignment();
+                margin-top: 30px;
+                height: 167px;
+                justify-content: space-between;
+                
+                .quickLink{
+                    text-decoration: none;
+                    color: black
+                }
+            }
+        }
+        .block__partThird{
+            @include columnAlignment();
+            margin-left: 168px;
+
+            .part_topTitle{
+                @include partTitle();
+                margin-right: 10px;
+            }
+            .part__cards{
+                @include columnAlignment();
+                margin-top: 30px;
+                height: 210px;
+                justify-content: space-between;
+
+
+                .cards__card{
+                    @include lineAlignment();
+
+                }
+            }
+            
+        }
+        .block__partFourth{
+            @include columnAlignment();
+            margin-left: 163px;
+        }
+    }
+}

@@ -1,0 +1,638 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  font-family: "Raleway", sans-serif;
+  max-width: 1350px;
+  margin: 0 285px;
+}
+
+.header {
+  height: 61px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.header .header__title {
+  font-size: 24px;
+  display: flex;
+  flex-direction: row;
+  color: #5E2727;
+}
+.header .header__title .title__first {
+  font-style: italic;
+  font-weight: 500;
+}
+.header .header__headerBlock {
+  width: 681px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.header .header__headerBlock .headerBlock__navbar {
+  margin-left: 13px;
+  width: 453px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header .header__headerBlock .headerBlock__navbar .navbar__parts {
+  color: #777777;
+  font-size: 18px;
+  text-decoration: none;
+}
+.header .header__headerBlock .headerBlock__navbar .navbar__parts:hover {
+  color: #5E2727;
+  font-weight: 600;
+}
+.header .header__headerBlock .headerBlock__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #342222;
+  color: white;
+  font-family: "Raleway";
+  letter-spacing: 1.2px;
+  width: 177px;
+  height: 61px;
+  font-size: 18px;
+  letter-spacing: 1.3px;
+}
+
+.home {
+  display: flex;
+  flex-direction: row;
+  font-family: "Raleway", sans-serif;
+  margin-left: 285px;
+}
+.home .home__textBlock {
+  display: flex;
+  flex-direction: column;
+  width: 637px;
+  height: 336px;
+  margin-top: 247px;
+}
+.home .home__textBlock .textBlock__title {
+  font-weight: 600;
+  letter-spacing: 0%;
+  line-height: 62px;
+  font-size: 52px;
+}
+.home .home__textBlock .textBlock__main {
+  margin-top: 23px;
+  letter-spacing: 0.1px;
+  color: #777777;
+  font-size: 16px;
+  line-height: 26px;
+  max-width: 565px;
+  height: 102px;
+}
+.home .home__textBlock .textBlock__btn {
+  margin-top: 30px;
+  width: 162px;
+  height: 61px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #342222;
+  color: white;
+  font-family: "Raleway";
+  letter-spacing: 1.2px;
+}
+.home .home__homeImg {
+  margin-top: 18px;
+  margin-left: 7px;
+}
+
+.transition {
+  margin-top: -60px;
+}
+
+.about {
+  display: flex;
+  flex-direction: row;
+  margin-top: -26px;
+  font-family: "Raleway", sans-serif;
+}
+.about .aboutImg {
+  margin-left: 169px;
+}
+.about .about__textBlock {
+  display: flex;
+  flex-direction: column;
+  width: 690px;
+  margin-top: 182px;
+  margin-left: -33px;
+}
+.about .about__textBlock .textBlock__topTitle {
+  font-weight: 600;
+  letter-spacing: 0%;
+  color: #5E2727;
+  font-size: 18px;
+  line-height: 26px;
+}
+.about .about__textBlock .textBlock__title {
+  font-weight: 600;
+  letter-spacing: 0%;
+  line-height: 62px;
+  font-size: 42px;
+  margin-top: 8px;
+}
+.about .about__textBlock .textBlock__mainF {
+  letter-spacing: 0.1px;
+  color: #777777;
+  font-size: 16px;
+  line-height: 26px;
+  margin-top: 15px;
+  max-width: 691px;
+}
+.about .about__textBlock .textBlock__mainS {
+  letter-spacing: 0.1px;
+  color: #777777;
+  font-size: 16px;
+  line-height: 26px;
+  margin-top: 7px;
+}
+.about .about__textBlock .textBlock__btn {
+  width: 153px;
+  height: 61px;
+  margin-top: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #342222;
+  color: white;
+  font-family: "Raleway";
+  letter-spacing: 1.2px;
+}
+
+.projects {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Raleway", sans-serif;
+  margin-left: 13px;
+  margin-top: 8px;
+}
+.projects .projects__topTitle {
+  font-weight: 600;
+  letter-spacing: 0%;
+  color: #5E2727;
+  font-size: 18px;
+  line-height: 26px;
+}
+.projects .projects__title {
+  font-weight: 600;
+  letter-spacing: 0%;
+  line-height: 62px;
+  margin-top: 8px;
+  font-size: 42px;
+}
+.projects .projects__projBlock {
+  display: flex;
+  flex-direction: row;
+}
+.projects .projects__projBlock .leftBtn {
+  margin-right: 40px;
+  margin-top: 390px;
+  width: 50px;
+  height: 50px;
+}
+.projects .projects__projBlock .projBlock__textBlock {
+  display: flex;
+  flex-direction: column;
+  background-color: #a3a3a3;
+  border-radius: 30px;
+  width: 1350px;
+  height: 625px;
+  margin-top: 102px;
+}
+.projects .projects__projBlock .projBlock__textBlock .textBlock__title {
+  margin-top: 348px;
+  margin-left: 45px;
+  line-height: 28px;
+  font-weight: 600;
+  font-size: 24px;
+  color: white;
+}
+.projects .projects__projBlock .projBlock__textBlock .textBlock__main {
+  width: 534px;
+  margin-top: 12px;
+  margin-left: 45px;
+  line-height: 26px;
+  font-size: 16px;
+  color: white;
+}
+.projects .projects__projBlock .projBlock__textBlock .textBlock__a {
+  margin-top: 20px;
+  margin-left: 45px;
+  line-height: auto;
+  font-size: 18px;
+  font-weight: 500;
+  text-decoration-line: underline;
+  color: white;
+}
+.projects .projects__projBlock .rightBtn {
+  margin-left: 40px;
+  margin-top: 390px;
+  width: 50px;
+  height: 50px;
+}
+
+.transitionS {
+  margin-top: 15px;
+}
+
+.windows {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Raleway", sans-serif;
+  margin-top: 5px;
+  margin-left: 13px;
+}
+.windows .windows__topTitle {
+  font-weight: 600;
+  letter-spacing: 0%;
+  color: #5E2727;
+  font-size: 18px;
+  line-height: 26px;
+}
+.windows .windows__title {
+  width: 702px;
+  font-weight: 600;
+  letter-spacing: 0%;
+  line-height: 62px;
+  text-align: center;
+  margin-top: 8px;
+  font-size: 42px;
+}
+.windows .windows__cardsBlock {
+  display: flex;
+  flex-direction: column;
+}
+.windows .windows__cardsBlock .cardsBlock__topBlock {
+  display: flex;
+  flex-direction: row;
+  width: 1350px;
+  justify-content: space-between;
+  margin-top: 52px;
+}
+.windows .windows__cardsBlock .cardsBlock__topBlock .cardsBlock__card {
+  width: 433px;
+}
+.windows .windows__cardsBlock .cardsBlock__topBlock .cardsBlock__card .card__cardTitle {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 28px;
+  margin-top: 18px;
+}
+.windows .windows__cardsBlock .cardsBlock__topBlock .cardsBlock__card .card__cardText {
+  letter-spacing: 0.1px;
+  color: #777777;
+  font-size: 16px;
+  line-height: 26px;
+  line-height: 28px;
+  letter-spacing: 0.09px;
+  margin-top: 10px;
+}
+.windows .windows__cardsBlock .cardsBlock__bottBlock {
+  display: flex;
+  flex-direction: row;
+  width: 1350px;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+.windows .windows__cardsBlock .cardsBlock__bottBlock .cardsBlock__card {
+  width: 433px;
+}
+.windows .windows__cardsBlock .cardsBlock__bottBlock .cardsBlock__card .card__cardTitle {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 28px;
+  margin-top: 18px;
+}
+.windows .windows__cardsBlock .cardsBlock__bottBlock .cardsBlock__card .card__cardText {
+  letter-spacing: 0.1px;
+  color: #777777;
+  font-size: 16px;
+  line-height: 26px;
+  line-height: 28px;
+  letter-spacing: 0.09px;
+  margin-top: 10px;
+}
+
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Raleway", sans-serif;
+  margin-left: 13px;
+  margin-top: -17px;
+}
+.testimonial .testimonial__topTitle {
+  font-weight: 600;
+  letter-spacing: 0%;
+  color: #5E2727;
+  font-size: 18px;
+  line-height: 26px;
+  font-size: 18px;
+}
+.testimonial .testimonial__title {
+  font-weight: 600;
+  letter-spacing: 0%;
+  line-height: 62px;
+  font-size: 42px;
+  letter-spacing: 0.5px;
+}
+.testimonial .testimonial__infoBlock {
+  display: flex;
+  flex-direction: row;
+  width: 1450px;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 5px;
+}
+.testimonial .testimonial__infoBlock .leftBtn {
+  width: 50px;
+  height: 50px;
+  margin-top: 120px;
+}
+.testimonial .testimonial__infoBlock .infoBlock__textBlock {
+  margin-top: 55px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 1030px;
+}
+.testimonial .testimonial__infoBlock .infoBlock__textBlock .client {
+  width: 100px;
+  height: 100px;
+}
+.testimonial .testimonial__infoBlock .infoBlock__textBlock .textBlock__main {
+  letter-spacing: 0.1px;
+  color: #777777;
+  font-size: 16px;
+  line-height: 26px;
+  margin-top: 30px;
+  letter-spacing: 0;
+}
+.testimonial .testimonial__infoBlock .rightBtn {
+  width: 50px;
+  height: 50px;
+  margin-top: 120px;
+}
+.testimonial .testimonial__clientBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 60px;
+  margin-left: 5px;
+}
+.testimonial .testimonial__clientBlock .clientBlock__name {
+  font-size: 24px;
+  color: #5E2727;
+  font-weight: 700;
+}
+.testimonial .testimonial__clientBlock .clientBlock__rang {
+  margin-top: 5px;
+  margin-left: 5px;
+}
+.testimonial .testimonial__clientBlock .stars {
+  margin-top: 13px;
+}
+.testimonial .pagination {
+  margin-top: 61px;
+  margin-left: 5px;
+}
+
+.sunguard {
+  display: flex;
+  flex-direction: row;
+}
+.sunguard .sunguard__textBlock {
+  display: flex;
+  flex-direction: column;
+  margin-left: 286px;
+}
+.sunguard .sunguard__textBlock .textBlock__topTitle {
+  font-weight: 600;
+  letter-spacing: 0%;
+  color: #5E2727;
+  font-size: 18px;
+  line-height: 26px;
+  margin-top: 46px;
+  font-family: "Raleway", sans-serif;
+}
+.sunguard .sunguard__textBlock .textBlock__cardsBlock {
+  display: flex;
+  flex-direction: column;
+  height: 507px;
+  justify-content: space-between;
+  margin-top: 95px;
+}
+.sunguard .sunguard__textBlock .textBlock__cardsBlock .cardsBlock__card {
+  display: flex;
+  flex-direction: row;
+  width: 638px;
+}
+.sunguard .sunguard__textBlock .textBlock__cardsBlock .cardsBlock__card .cardImg {
+  width: 49px;
+  height: 57px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  max-width: none;
+}
+.sunguard .sunguard__textBlock .textBlock__cardsBlock .cardsBlock__card .card__text {
+  margin-left: 22px;
+  font-family: "Open Sans", sans-serif;
+}
+.sunguard .sunguard__textBlock .textBlock__cardsBlock .cardsBlock__card .card__text .text__title {
+  color: #5E2727;
+  margin-top: 12px;
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 600;
+}
+.sunguard .sunguard__textBlock .textBlock__cardsBlock .cardsBlock__card .card__text .text__main {
+  margin-top: 8px;
+  letter-spacing: 0.1px;
+  color: #777777;
+  font-size: 16px;
+  line-height: 26px;
+}
+.sunguard .sunguardImg {
+  margin-top: -128px;
+  margin-left: 12px;
+}
+
+.transitionT {
+  margin-top: -35px;
+}
+
+.blog {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Raleway", sans-serif;
+  margin-top: -13px;
+}
+.blog .blog__topTitle {
+  font-weight: 600;
+  letter-spacing: 0%;
+  color: #5E2727;
+  font-size: 18px;
+  line-height: 26px;
+  margin-left: 13px;
+}
+.blog .blog__title {
+  margin-left: 13px;
+  font-weight: 600;
+  letter-spacing: 0%;
+  line-height: 62px;
+  font-size: 42px;
+  letter-spacing: 0.5px;
+}
+.blog .blog__blogBlock {
+  margin-top: 33px;
+  display: flex;
+  flex-direction: row;
+  width: 1350px;
+  justify-content: space-between;
+}
+.blog .blog__blogBlock .blogBlock__card {
+  width: 431px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.blog .blog__blogBlock .blogBlock__card .card__renctangle {
+  max-width: 430px;
+  height: 351px;
+  margin-left: 13px;
+}
+.blog .blog__blogBlock .blogBlock__card .card__title {
+  color: #5E2727;
+  margin-top: 17px;
+  max-width: 408px;
+  text-align: left;
+  font-size: 24px;
+  line-height: 34px;
+  font-weight: 600;
+}
+.blog .blog__blogBlock .blogBlock__card .card__main {
+  max-width: 430px;
+  letter-spacing: 0.1px;
+  color: #777777;
+  font-size: 16px;
+  line-height: 26px;
+  margin-top: 5px;
+  margin-left: 8px;
+}
+.blog .blog__blogBlock .blogBlock__card .card__readMore {
+  max-width: 116px;
+  display: flex;
+  flex-direction: row;
+  margin-top: 12px;
+  margin-right: 298px;
+}
+.blog .blog__blogBlock .blogBlock__card .card__readMore .readMore__a {
+  line-height: 25px;
+  font-weight: 700;
+  letter-spacing: 0.1px;
+  color: #5E2727;
+  width: 89px;
+}
+
+.footer {
+  margin: 17px 226px 0 226px;
+  max-width: 1350px;
+  display: flex;
+  flex-direction: column;
+  font-family: "Raleway", sans-serif;
+  align-items: center;
+}
+.footer .footer__block {
+  display: flex;
+  flex-direction: row;
+}
+.footer .footer__block .block__partFirst {
+  display: flex;
+  flex-direction: column;
+}
+.footer .footer__block .block__partFirst .partFirst__title {
+  font-size: 44px;
+  display: flex;
+  flex-direction: row;
+  color: #5E2727;
+}
+.footer .footer__block .block__partFirst .partFirst__title .title__first {
+  font-style: italic;
+  font-weight: 500;
+}
+.footer .footer__block .block__partFirst .partFirst__links {
+  width: 190px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 38px;
+}
+.footer .footer__block .block__partSecond {
+  display: flex;
+  flex-direction: column;
+  margin-left: 78px;
+}
+.footer .footer__block .block__partSecond .part_topTitle {
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  color: #5E2727;
+  font-size: 20px;
+  line-height: auto;
+}
+.footer .footer__block .block__partSecond .part__quickLinks {
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+  height: 167px;
+  justify-content: space-between;
+}
+.footer .footer__block .block__partSecond .part__quickLinks .quickLink {
+  text-decoration: none;
+  color: black;
+}
+.footer .footer__block .block__partThird {
+  display: flex;
+  flex-direction: column;
+  margin-left: 168px;
+}
+.footer .footer__block .block__partThird .part_topTitle {
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  color: #5E2727;
+  font-size: 20px;
+  line-height: auto;
+  margin-right: 10px;
+}
+.footer .footer__block .block__partThird .part__cards {
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+  height: 210px;
+  justify-content: space-between;
+}
+.footer .footer__block .block__partThird .part__cards .cards__card {
+  display: flex;
+  flex-direction: row;
+}
+.footer .footer__block .block__partFourth {
+  display: flex;
+  flex-direction: column;
+  margin-left: 163px;
+}/*# sourceMappingURL=styles.css.map */
